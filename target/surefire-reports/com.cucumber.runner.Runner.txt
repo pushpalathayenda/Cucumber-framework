@@ -1,0 +1,44 @@
+-------------------------------------------------------------------------------
+Test set: com.cucumber.runner.Runner
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 93.34 s <<< FAILURE! -- in com.cucumber.runner.Runner
+contact module.View a Contact in the Recent Contact Frame -- Time elapsed: 4.650 s <<< ERROR!
+org.openqa.selenium.NoSuchElementException: 
+no such element: Unable to locate element: {"method":"css selector","selector":"#password"}
+  (Session info: chrome=152.0.7977.83)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'LUCKY', ip: '10.0.0.38', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 152.0.7977.83, chrome: {chromedriverVersion: 152.0.7977.82 (d04cdb24d67b..., userDataDir: C:\salesforcechrome}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54080}, goog:processID: 43808, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4f10d474f7ad27d51c4d9c9604bf08f7
+*** Element info: {Using=id, value=password}
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
+	at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElementById(RemoteWebDriver.java:372)
+	at org.openqa.selenium.By$ById.findElement(By.java:188)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
+	at com.cucumber.Base.BasePage.getElement(BasePage.java:50)
+	at com.cucumber.Base.BasePage.enter_value_in_textbox(BasePage.java:36)
+	at com.cucumber.steps.Steps.user_entered_the_password_in_textbox_value_as(Steps.java:48)
+	at ✽.user entered the password in textbox "password" value as "Lathamurali@123"(file:///C:/Users/pushp/eclipse-workspace1/SalesforceAutomationCucumber/Features/SalesforceContacts.feature:10)
+
+contact module.Verify error message when View Name is missing in Create New View -- Time elapsed: 12.85 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.By.findElement(org.openqa.selenium.SearchContext)" because "by" is null
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
+	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:205)
+	at org.openqa.selenium.support.ui.ExpectedConditions$7.apply(ExpectedConditions.java:201)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:249)
+	at com.cucumber.Base.BasePage.waitforElement(BasePage.java:70)
+	at com.cucumber.Base.BasePage.getElementText(BasePage.java:56)
+	at com.cucumber.steps.Steps.verify_displays(Steps.java:80)
+	at ✽.verify "view_name_error" displays "Error: You must enter a value"(file:///C:/Users/pushp/eclipse-workspace1/SalesforceAutomationCucumber/Features/SalesforceContacts.feature:51)
+
