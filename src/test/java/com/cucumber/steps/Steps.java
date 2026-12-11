@@ -166,14 +166,15 @@ public void verify_does_not_display(String elementName, String expectedText) {
 
 
 @After
-	public void teardown(Scenario scenario)
+	public void teardown(Scenario scenario) throws InterruptedException
 	{
 		byte[] screenshot=null;
 		screenshot=((TakesScreenshot)driver).getScreenshotAs(OutputType.BYTES);
 		scenario.attach(screenshot, "image/png",scenario.getName());
 	
-		driver.close();
+		driver.quit();
 		driver=null;
+		Thread.sleep(2000);
 	}
 }
 

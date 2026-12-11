@@ -44,7 +44,7 @@ public class RandomScenarioPage extends BasePage {
 	       // addobj("combo_other_link", By.xpath("//a[@href='javascript:pickValue(4);']"));
 	        addobj("combo_other_link", By.xpath("//a[@href='javascript:pickValue(4);']"));
 	        addobj("end_time_field", By.xpath("//input[@id='EndDateTime_time']"));
-	        addobj("end_time_9pm", By.xpath("//div[@id='timePickerItem_42']"));
+	        addobj("end_time_9pm", By.xpath("//div[@id='simpleTimePicker']//div[@id='timePickerItem_42']"));
 	        addobj("save_event_button", By.xpath("(//input[@value=' Save '])[1]"));
 	        addobj("created_event_link", By.xpath("//a//span[text()='Other']"));
 	        // Blocking a Recurring Event in Calendar (TC38)

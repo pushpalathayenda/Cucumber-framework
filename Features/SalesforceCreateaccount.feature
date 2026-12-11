@@ -26,10 +26,10 @@ Then verify "created_account_name" displays "SalesforceTNG"
 Scenario: Create a new Account View in Salesforce
  When user wait and click on "accounts_tab" link
   And user wait and click on "create_new_view_link" link
- And user entered the text in textbox "view_name" value as "Salesforce_Account1"
-And user entered the text in textbox "view_unique_name" value as "Salesforce_Account1"
+ And user entered the text in textbox "view_name" value as "Salesforce_Account2"
+And user entered the text in textbox "view_unique_name" value as "Salesforce_Account2"
 And user wait and click on "save_view_button" button
-Then verify "view_list_dropdown" contains tab "Salesforce_Account1"
+Then verify "view_list_dropdown" contains tab "Salesforce_Account2"
 
 @TC12
   Scenario: Edit an existing Account View in Salesforce
@@ -71,7 +71,7 @@ And user wait and click on "from_date_calendar_icon" button
  And user wait and click on "to_date_calendar_icon" button
  And user wait and click on "to_today_button" button
 And user wait and click on "save_report_button" button
- And user entered the text in textbox "report_name_input" value as "Report1"
+ And user entered the text in textbox "report_name_input" value as "Report2"
  And user wait and click on "report_unique_name_input" button
 And user wait and click on "save_and_run_report_button" button
 Then verify "generated_report_header" is displayed

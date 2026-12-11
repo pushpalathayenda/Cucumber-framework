@@ -57,8 +57,8 @@ Then verify "select_from_dropdown" displays "Today's Leads"
 Scenario: Check New button on Leads Home and Create New Lead
   
   And user wait and click on "new_lead" button
-  And user entered the text in textbox "lead_last_name" value as "ABCDEFg"
-  And user entered the text in textbox "lead_company_name" value as "ABCDEFg"
+  And user entered the text in textbox "lead_last_name" value as "ABCDEFGH"
+  And user entered the text in textbox "lead_company_name" value as "ABCDEFGH"
   And user wait and click on "save_lead" button
-  Then verify "created_lead_header" displays "ABCDEFg"
+  Then verify "created_lead_header" displays "ABCDEFGH"
 

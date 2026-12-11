@@ -9,7 +9,7 @@ import io.cucumber.junit.CucumberOptions;
 @CucumberOptions(features="Features//SalesforceRandomscenario.feature",
 
                glue={"com.cucumber.steps"},
-               tags="@TC37",
+               tags="@Features",
               
               plugin={"pretty","html:target/cucumber-reports/cucumber.html",
               "json:target/cucumber-reports/cucumber.json"})

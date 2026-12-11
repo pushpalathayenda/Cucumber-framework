@@ -75,7 +75,7 @@ Scenario: Blocking a recurring event in the calendar
   And user switches to new window
   And user wait and click on "combo_other_link" link
   And user switches back to main window
-  And user entered the text in textbox "end_time_field" value as "7:00 PM"
+  And user entered the text in textbox "end_time_field" value as "10:00 PM"
   And user wait and click on "recurrence_checkbox" button
   And user wait and click on "weekly_radio_button" button
   And user entered the text in textbox "recurrence_end_date" value as "12/22/2026"
